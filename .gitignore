@@ -8,8 +8,8 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Large trained model weights (exceed GitHub's 100MB file limit)
-# Re-train or download these separately (see README)
+# Large trained model weights live on GitHub Releases, not in git.
+# Run "python download_models.py" after cloning to fetch them.
 saved_models/
 
 # Runtime uploads & generated outputs

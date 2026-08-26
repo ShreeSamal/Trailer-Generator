@@ -21,10 +21,20 @@ pip install -r requirements.txt
 python app.py
 ```
 
-## Notes
+## Model Weights
 
-The large image-captioning weights in `saved_models/`
-(`image_captioning_coco_weights.h5`, `image_captioning_transformer_weights_2.h5`)
-are **not included** in this repository because they exceed GitHub's 100 MB file
-limit. Re-train them via `model.py` or host them separately (e.g., cloud storage,
-Git LFS) and place them in `saved_models/`.
+The trained image-captioning weights are too large for git (>100 MB), so they
+are attached to the [`model-weights` release](https://github.com/ShreeSamal/Trailer-Generator/releases/tag/model-weights)
+of this repository:
+
+- `saved_models/image_captioning_coco_weights.h5` (~204 MB)
+- `saved_models/image_captioning_transformer_weights_2.h5` (~192 MB)
+
+After cloning, fetch them once with:
+
+```bash
+python download_models.py
+```
+
+This places them in `saved_models/` automatically (no extra dependencies needed).
+
