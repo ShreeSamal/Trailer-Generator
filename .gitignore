@@ -1,0 +1,29 @@
+# Virtual environment
+env/
+venv/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large trained model weights (exceed GitHub's 100MB file limit)
+# Re-train or download these separately (see README)
+saved_models/
+
+# Runtime uploads & generated outputs
+uploads/
+output_json/
+output_trailers/
+
+# Secrets / environment config
+.env
+.env.*
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

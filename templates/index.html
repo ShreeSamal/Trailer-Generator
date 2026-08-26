@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Movie</title>
+</head>
+<body>
+    <h1>Upload Movie Video</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label for="file">Select a video file:</label>
+        <input type="file" name="file" id="file" accept="video/*" required>
+        <br><br>
+        <label for="demographic">Select Demographic:</label>
+        <select name="demographic" id="demographic" required>
+            <option value="Action">Action</option>
+            <option value="Love">Love</option>
+            <option value="Drama">Drama</option>
+            <option value="Other">Other</option>
+        </select>
+        <br><br>
+        <input type="submit" value="Upload and Generate Trailer">
+    </form>
+</body>
+</html>
